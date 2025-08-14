@@ -1,0 +1,22 @@
+# Visual Studio
+.vs/
+*.vcxproj.user
+*.suo
+*.user
+*.cache
+*.log
+
+# Build artifacts
+*.exe
+*.obj
+*.pdb
+*.ipch
+*.aps
+*.ncb
+*.ilk
+*.tmp
+*.zip
+
+# OS-specific
+Thumbs.db
+.DS_Store
